@@ -40,8 +40,8 @@ CAMPOS_INTEIROS = ["id_guilda", "id_jogador", "id_personagem", "nivel"]
 
 def linha_para_documento(linha, campos):
     """Transforma uma linha do Oracle (tupla) em um documento (dicionário).
-    Ex.: (1, 'Lobos de Prata', '15/01/2026') ->
-         {'id_guilda': 1, 'nome': 'Lobos de Prata', 'data_criacao': '15/01/2026'}"""
+    Ex.: (1, 'Touros Negros', '15/01/2026') ->
+         {'id_guilda': 1, 'nome': 'Touros Negros', 'data_criacao': '15/01/2026'}"""
     documento = {}
     for i in range(len(campos)):
         valor = linha[i]

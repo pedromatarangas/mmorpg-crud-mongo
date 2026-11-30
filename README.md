@@ -14,7 +14,7 @@ Aplicação de terminal em **Python** que faz o CRUD (inserir, atualizar, remove
 
 ## Vídeo de demonstração
 
-[Assista no YouTube](COLE_O_LINK_DO_VIDEO_AQUI)
+[Assista no YouTube](https://youtu.be/8L9hBuLPTXY)
 
 ## Modelo de dados
 

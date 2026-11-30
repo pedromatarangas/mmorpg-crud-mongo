@@ -35,7 +35,7 @@ class OracleQueries:
 
     def consultar(self, sql):
         """Executa um SELECT e devolve uma lista de linhas.
-        Cada linha é uma tupla, ex.: [(1, 'Lobos de Prata'), (2, 'Ordem do Dragao')]"""
+        Cada linha é uma tupla, ex.: [(1, 'Touros Negros'), (2, 'Alvorecer Dourado')]"""
         self.conectar()
         self.cursor.execute(self.limpar_sql(sql))
         return self.cursor.fetchall()
